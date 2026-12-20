@@ -1,0 +1,1374 @@
+[
+  {
+    "file": "doc_000.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Sharma Traders Pvt Ltd",
+      "invoice_number": "INV-2025-1000",
+      "invoice_date": "2025-06-19",
+      "subtotal": 400.0,
+      "tax_amount": 48.0,
+      "total": 448.0,
+      "currency": "INR",
+      "tax_id": "27UBSGB2408P7Z4",
+      "n_line_items": 1
+    },
+    "line_items": [
+      {
+        "description": "Whiteboard Marker",
+        "quantity": 5,
+        "unit_price": 80.0,
+        "amount": 400.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_001.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Lakshmi Office Supplies",
+      "invoice_number": "INV-2025-1001",
+      "invoice_date": "2025-05-08",
+      "subtotal": 270.0,
+      "tax_amount": 48.6,
+      "total": 318.6,
+      "currency": "INR",
+      "tax_id": "36BHBTE5744P3ZQ",
+      "n_line_items": 1
+    },
+    "line_items": [
+      {
+        "description": "USB Cable",
+        "quantity": 6,
+        "unit_price": 45.0,
+        "amount": 270.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_002.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Gupta Electronics",
+      "invoice_number": "INV-2025-1002",
+      "invoice_date": "2025-10-24",
+      "subtotal": 1250.0,
+      "tax_amount": 150.0,
+      "total": 1400.0,
+      "currency": "INR",
+      "tax_id": "07DTYCU1976V4ZH",
+      "n_line_items": 1
+    },
+    "line_items": [
+      {
+        "description": "Cloud Hosting Plan",
+        "quantity": 5,
+        "unit_price": 250.0,
+        "amount": 1250.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_003.jpg",
+    "scanned": true,
+    "fields": {
+      "vendor": "Patel Packaging Works",
+      "invoice_number": "RC-71027",
+      "invoice_date": "2025-10-04",
+      "subtotal": 21199.0,
+      "tax_amount": 2543.88,
+      "total": 23742.88,
+      "currency": "INR",
+      "tax_id": "24VCDSP3702L3ZW",
+      "n_line_items": 4
+    },
+    "line_items": [
+      {
+        "description": "Desk Lamp",
+        "quantity": 6,
+        "unit_price": 250.0,
+        "amount": 1500.0
+      },
+      {
+        "description": "Printer Toner",
+        "quantity": 1,
+        "unit_price": 499.0,
+        "amount": 499.0
+      },
+      {
+        "description": "USB Cable",
+        "quantity": 5,
+        "unit_price": 2400.0,
+        "amount": 12000.0
+      },
+      {
+        "description": "Laptop Stand",
+        "quantity": 3,
+        "unit_price": 2400.0,
+        "amount": 7200.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_004.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Hyderabad Fresh Mart",
+      "invoice_number": "RC-54580",
+      "invoice_date": "2025-10-17",
+      "subtotal": 1139.0,
+      "tax_amount": null,
+      "total": 1139.0,
+      "currency": "INR",
+      "tax_id": "36ZYKWU8301K7ZN",
+      "n_line_items": 3
+    },
+    "line_items": [
+      {
+        "description": "Cloud Hosting Plan",
+        "quantity": 4,
+        "unit_price": 80.0,
+        "amount": 320.0
+      },
+      {
+        "description": "Wireless Mouse",
+        "quantity": 1,
+        "unit_price": 499.0,
+        "amount": 499.0
+      },
+      {
+        "description": "File Folder",
+        "quantity": 4,
+        "unit_price": 80.0,
+        "amount": 320.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_005.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Blue Nile Trading LLC",
+      "invoice_number": "RC-32026",
+      "invoice_date": "2025-01-16",
+      "subtotal": 250.0,
+      "tax_amount": 30.0,
+      "total": 280.0,
+      "currency": "AED",
+      "tax_id": "100227359750003",
+      "n_line_items": 1
+    },
+    "line_items": [
+      {
+        "description": "Wireless Mouse",
+        "quantity": 1,
+        "unit_price": 250.0,
+        "amount": 250.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_006.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Acme Cloud Services Inc",
+      "invoice_number": "INV-2025-1006",
+      "invoice_date": "2025-07-27",
+      "subtotal": 13036.0,
+      "tax_amount": null,
+      "total": 13036.0,
+      "currency": "USD",
+      "tax_id": "32-3538365",
+      "n_line_items": 4
+    },
+    "line_items": [
+      {
+        "description": "Notebook Pack",
+        "quantity": 4,
+        "unit_price": 499.0,
+        "amount": 1996.0
+      },
+      {
+        "description": "HDMI Adapter",
+        "quantity": 6,
+        "unit_price": 1200.0,
+        "amount": 7200.0
+      },
+      {
+        "description": "Printer Toner",
+        "quantity": 3,
+        "unit_price": 1200.0,
+        "amount": 3600.0
+      },
+      {
+        "description": "Laptop Stand",
+        "quantity": 2,
+        "unit_price": 120.0,
+        "amount": 240.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_007.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Northwind Stationers Ltd",
+      "invoice_number": "INV-2025-1007",
+      "invoice_date": "2025-05-04",
+      "subtotal": 7740.0,
+      "tax_amount": 1393.2,
+      "total": 9133.2,
+      "currency": "GBP",
+      "tax_id": "97-7583025",
+      "n_line_items": 3
+    },
+    "line_items": [
+      {
+        "description": "Printer Toner",
+        "quantity": 4,
+        "unit_price": 850.0,
+        "amount": 3400.0
+      },
+      {
+        "description": "A4 Paper Ream",
+        "quantity": 5,
+        "unit_price": 850.0,
+        "amount": 4250.0
+      },
+      {
+        "description": "Laptop Stand",
+        "quantity": 2,
+        "unit_price": 45.0,
+        "amount": 90.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_008.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Acme Cloud Services Inc",
+      "invoice_number": "BL/23/2008",
+      "invoice_date": "2025-07-25",
+      "subtotal": 250.0,
+      "tax_amount": 20.0,
+      "total": 270.0,
+      "currency": "USD",
+      "tax_id": "30-2844290",
+      "n_line_items": 1
+    },
+    "line_items": [
+      {
+        "description": "USB Cable",
+        "quantity": 1,
+        "unit_price": 250.0,
+        "amount": 250.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_009.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Sharma Traders Pvt Ltd",
+      "invoice_number": "SI-29826",
+      "invoice_date": "2025-02-26",
+      "subtotal": 225.0,
+      "tax_amount": null,
+      "total": 225.0,
+      "currency": "INR",
+      "tax_id": "27GVNEW5132M6Z5",
+      "n_line_items": 1
+    },
+    "line_items": [
+      {
+        "description": "Desk Lamp",
+        "quantity": 5,
+        "unit_price": 45.0,
+        "amount": 225.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_010.jpg",
+    "scanned": true,
+    "fields": {
+      "vendor": "Lakshmi Office Supplies",
+      "invoice_number": "BL/72/2010",
+      "invoice_date": "2025-03-05",
+      "subtotal": 8574.0,
+      "tax_amount": null,
+      "total": 8574.0,
+      "currency": "INR",
+      "tax_id": "36GSMEY9899A9ZZ",
+      "n_line_items": 3
+    },
+    "line_items": [
+      {
+        "description": "Ball Pen Box",
+        "quantity": 6,
+        "unit_price": 850.0,
+        "amount": 5100.0
+      },
+      {
+        "description": "Laptop Stand",
+        "quantity": 6,
+        "unit_price": 499.0,
+        "amount": 2994.0
+      },
+      {
+        "description": "File Folder",
+        "quantity": 4,
+        "unit_price": 120.0,
+        "amount": 480.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_011.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Hyderabad Fresh Mart",
+      "invoice_number": "INV-2025-1011",
+      "invoice_date": "2025-09-27",
+      "subtotal": 6300.0,
+      "tax_amount": 756.0,
+      "total": 7056.0,
+      "currency": "INR",
+      "tax_id": "36ZAAJR5246G6Z7",
+      "n_line_items": 3
+    },
+    "line_items": [
+      {
+        "description": "Packing Tape",
+        "quantity": 2,
+        "unit_price": 250.0,
+        "amount": 500.0
+      },
+      {
+        "description": "USB Cable",
+        "quantity": 4,
+        "unit_price": 250.0,
+        "amount": 1000.0
+      },
+      {
+        "description": "Cloud Hosting Plan",
+        "quantity": 2,
+        "unit_price": 2400.0,
+        "amount": 4800.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_012.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Blue Nile Trading LLC",
+      "invoice_number": "INV-2025-1012",
+      "invoice_date": "2025-07-10",
+      "subtotal": 4585.0,
+      "tax_amount": 825.3,
+      "total": 5410.3,
+      "currency": "AED",
+      "tax_id": "100236752197003",
+      "n_line_items": 4
+    },
+    "line_items": [
+      {
+        "description": "USB Cable",
+        "quantity": 5,
+        "unit_price": 45.0,
+        "amount": 225.0
+      },
+      {
+        "description": "Desk Lamp",
+        "quantity": 4,
+        "unit_price": 850.0,
+        "amount": 3400.0
+      },
+      {
+        "description": "File Folder",
+        "quantity": 6,
+        "unit_price": 80.0,
+        "amount": 480.0
+      },
+      {
+        "description": "Wireless Mouse",
+        "quantity": 6,
+        "unit_price": 80.0,
+        "amount": 480.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_013.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Gupta Electronics",
+      "invoice_number": "RC-21370",
+      "invoice_date": "2025-08-15",
+      "subtotal": 13080.0,
+      "tax_amount": 654.0,
+      "total": 13734.0,
+      "currency": "INR",
+      "tax_id": "07VVRXM3554T9Z8",
+      "n_line_items": 4
+    },
+    "line_items": [
+      {
+        "description": "Wireless Mouse",
+        "quantity": 6,
+        "unit_price": 120.0,
+        "amount": 720.0
+      },
+      {
+        "description": "Notebook Pack",
+        "quantity": 2,
+        "unit_price": 120.0,
+        "amount": 240.0
+      },
+      {
+        "description": "Keyboard",
+        "quantity": 1,
+        "unit_price": 120.0,
+        "amount": 120.0
+      },
+      {
+        "description": "Ball Pen Box",
+        "quantity": 5,
+        "unit_price": 2400.0,
+        "amount": 12000.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_014.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Sharma Traders Pvt Ltd",
+      "invoice_number": "TX-79020",
+      "invoice_date": "2025-01-12",
+      "subtotal": 999.0,
+      "tax_amount": 49.95,
+      "total": 1048.95,
+      "currency": "INR",
+      "tax_id": "27KSHUL5249T7Z2",
+      "n_line_items": 2
+    },
+    "line_items": [
+      {
+        "description": "Notebook Pack",
+        "quantity": 2,
+        "unit_price": 250.0,
+        "amount": 500.0
+      },
+      {
+        "description": "Whiteboard Marker",
+        "quantity": 1,
+        "unit_price": 499.0,
+        "amount": 499.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_015.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Sharma Traders Pvt Ltd",
+      "invoice_number": "SI-86460",
+      "invoice_date": "2025-07-05",
+      "subtotal": 1035.0,
+      "tax_amount": 51.75,
+      "total": 1086.75,
+      "currency": "INR",
+      "tax_id": "27RVZDT2011L9ZY",
+      "n_line_items": 4
+    },
+    "line_items": [
+      {
+        "description": "Whiteboard Marker",
+        "quantity": 2,
+        "unit_price": 45.0,
+        "amount": 90.0
+      },
+      {
+        "description": "HDMI Adapter",
+        "quantity": 4,
+        "unit_price": 120.0,
+        "amount": 480.0
+      },
+      {
+        "description": "Laptop Stand",
+        "quantity": 5,
+        "unit_price": 45.0,
+        "amount": 225.0
+      },
+      {
+        "description": "File Folder",
+        "quantity": 2,
+        "unit_price": 120.0,
+        "amount": 240.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_016.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Lakshmi Office Supplies",
+      "invoice_number": "BL/17/2016",
+      "invoice_date": "2025-10-18",
+      "subtotal": 2400.0,
+      "tax_amount": null,
+      "total": 2400.0,
+      "currency": "INR",
+      "tax_id": "36CQLVS9391G5ZK",
+      "n_line_items": 1
+    },
+    "line_items": [
+      {
+        "description": "Monitor Arm",
+        "quantity": 1,
+        "unit_price": 2400.0,
+        "amount": 2400.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_017.jpg",
+    "scanned": true,
+    "fields": {
+      "vendor": "Northwind Stationers Ltd",
+      "invoice_number": "BL/41/2017",
+      "invoice_date": "2025-09-21",
+      "subtotal": 3600.0,
+      "tax_amount": 648.0,
+      "total": 4248.0,
+      "currency": "GBP",
+      "tax_id": "50-2217121",
+      "n_line_items": 2
+    },
+    "line_items": [
+      {
+        "description": "Whiteboard Marker",
+        "quantity": 2,
+        "unit_price": 1200.0,
+        "amount": 2400.0
+      },
+      {
+        "description": "Wireless Mouse",
+        "quantity": 1,
+        "unit_price": 1200.0,
+        "amount": 1200.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_018.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Hyderabad Fresh Mart",
+      "invoice_number": "SI-94339",
+      "invoice_date": "2025-03-08",
+      "subtotal": 11080.0,
+      "tax_amount": 554.0,
+      "total": 11634.0,
+      "currency": "INR",
+      "tax_id": "36XHFYP9447N6Z8",
+      "n_line_items": 3
+    },
+    "line_items": [
+      {
+        "description": "Laptop Stand",
+        "quantity": 4,
+        "unit_price": 250.0,
+        "amount": 1000.0
+      },
+      {
+        "description": "Printer Toner",
+        "quantity": 6,
+        "unit_price": 80.0,
+        "amount": 480.0
+      },
+      {
+        "description": "File Folder",
+        "quantity": 4,
+        "unit_price": 2400.0,
+        "amount": 9600.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_019.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Patel Packaging Works",
+      "invoice_number": "INV-2025-1019",
+      "invoice_date": "2025-07-06",
+      "subtotal": 6165.0,
+      "tax_amount": null,
+      "total": 6165.0,
+      "currency": "INR",
+      "tax_id": "24DHDCJ5455B3ZE",
+      "n_line_items": 3
+    },
+    "line_items": [
+      {
+        "description": "HDMI Adapter",
+        "quantity": 6,
+        "unit_price": 45.0,
+        "amount": 270.0
+      },
+      {
+        "description": "Wireless Mouse",
+        "quantity": 4,
+        "unit_price": 850.0,
+        "amount": 3400.0
+      },
+      {
+        "description": "Whiteboard Marker",
+        "quantity": 5,
+        "unit_price": 499.0,
+        "amount": 2495.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_020.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Gupta Electronics",
+      "invoice_number": "INV-2025-1020",
+      "invoice_date": "2025-08-09",
+      "subtotal": 1055.0,
+      "tax_amount": 126.6,
+      "total": 1181.6,
+      "currency": "INR",
+      "tax_id": "07CVHCJ2993Q1ZG",
+      "n_line_items": 4
+    },
+    "line_items": [
+      {
+        "description": "Keyboard",
+        "quantity": 1,
+        "unit_price": 120.0,
+        "amount": 120.0
+      },
+      {
+        "description": "Desk Lamp",
+        "quantity": 4,
+        "unit_price": 80.0,
+        "amount": 320.0
+      },
+      {
+        "description": "Ball Pen Box",
+        "quantity": 3,
+        "unit_price": 45.0,
+        "amount": 135.0
+      },
+      {
+        "description": "Printer Toner",
+        "quantity": 6,
+        "unit_price": 80.0,
+        "amount": 480.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_021.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Acme Cloud Services Inc",
+      "invoice_number": "TX-15663",
+      "invoice_date": "2025-05-22",
+      "subtotal": 635.0,
+      "tax_amount": 50.8,
+      "total": 685.8,
+      "currency": "USD",
+      "tax_id": "90-6117141",
+      "n_line_items": 2
+    },
+    "line_items": [
+      {
+        "description": "Ball Pen Box",
+        "quantity": 3,
+        "unit_price": 45.0,
+        "amount": 135.0
+      },
+      {
+        "description": "Laptop Stand",
+        "quantity": 2,
+        "unit_price": 250.0,
+        "amount": 500.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_022.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Hyderabad Fresh Mart",
+      "invoice_number": "BL/74/2022",
+      "invoice_date": "2025-08-21",
+      "subtotal": 12295.0,
+      "tax_amount": 614.75,
+      "total": 12909.75,
+      "currency": "INR",
+      "tax_id": "36QDXWP9110T7ZC",
+      "n_line_items": 3
+    },
+    "line_items": [
+      {
+        "description": "Monitor Arm",
+        "quantity": 1,
+        "unit_price": 45.0,
+        "amount": 45.0
+      },
+      {
+        "description": "A4 Paper Ream",
+        "quantity": 1,
+        "unit_price": 250.0,
+        "amount": 250.0
+      },
+      {
+        "description": "Printer Toner",
+        "quantity": 5,
+        "unit_price": 2400.0,
+        "amount": 12000.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_023.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Patel Packaging Works",
+      "invoice_number": "INV-2025-1023",
+      "invoice_date": "2025-05-02",
+      "subtotal": 8259.0,
+      "tax_amount": 991.08,
+      "total": 9250.08,
+      "currency": "INR",
+      "tax_id": "24VHYKB8527F3ZR",
+      "n_line_items": 4
+    },
+    "line_items": [
+      {
+        "description": "Desk Lamp",
+        "quantity": 1,
+        "unit_price": 499.0,
+        "amount": 499.0
+      },
+      {
+        "description": "A4 Paper Ream",
+        "quantity": 4,
+        "unit_price": 120.0,
+        "amount": 480.0
+      },
+      {
+        "description": "Laptop Stand",
+        "quantity": 1,
+        "unit_price": 80.0,
+        "amount": 80.0
+      },
+      {
+        "description": "Whiteboard Marker",
+        "quantity": 6,
+        "unit_price": 1200.0,
+        "amount": 7200.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_024.jpg",
+    "scanned": true,
+    "fields": {
+      "vendor": "Northwind Stationers Ltd",
+      "invoice_number": "RC-53113",
+      "invoice_date": "2025-01-06",
+      "subtotal": 5390.0,
+      "tax_amount": null,
+      "total": 5390.0,
+      "currency": "GBP",
+      "tax_id": "70-5679649",
+      "n_line_items": 3
+    },
+    "line_items": [
+      {
+        "description": "USB Cable",
+        "quantity": 2,
+        "unit_price": 850.0,
+        "amount": 1700.0
+      },
+      {
+        "description": "A4 Paper Ream",
+        "quantity": 2,
+        "unit_price": 45.0,
+        "amount": 90.0
+      },
+      {
+        "description": "Printer Toner",
+        "quantity": 3,
+        "unit_price": 1200.0,
+        "amount": 3600.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_025.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Lakshmi Office Supplies",
+      "invoice_number": "TX-62364",
+      "invoice_date": "2025-05-20",
+      "subtotal": 499.0,
+      "tax_amount": 59.88,
+      "total": 558.88,
+      "currency": "INR",
+      "tax_id": "36WHCUS3543X7ZB",
+      "n_line_items": 1
+    },
+    "line_items": [
+      {
+        "description": "Notebook Pack",
+        "quantity": 1,
+        "unit_price": 499.0,
+        "amount": 499.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_026.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Northwind Stationers Ltd",
+      "invoice_number": "SI-91095",
+      "invoice_date": "2025-03-22",
+      "subtotal": 7920.0,
+      "tax_amount": null,
+      "total": 7920.0,
+      "currency": "GBP",
+      "tax_id": "97-4857765",
+      "n_line_items": 2
+    },
+    "line_items": [
+      {
+        "description": "A4 Paper Ream",
+        "quantity": 6,
+        "unit_price": 1200.0,
+        "amount": 7200.0
+      },
+      {
+        "description": "Whiteboard Marker",
+        "quantity": 6,
+        "unit_price": 120.0,
+        "amount": 720.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_027.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Sharma Traders Pvt Ltd",
+      "invoice_number": "INV-2025-1027",
+      "invoice_date": "2025-01-26",
+      "subtotal": 6166.0,
+      "tax_amount": null,
+      "total": 6166.0,
+      "currency": "INR",
+      "tax_id": "27ZSTCX9617C8ZU",
+      "n_line_items": 4
+    },
+    "line_items": [
+      {
+        "description": "Whiteboard Marker",
+        "quantity": 6,
+        "unit_price": 45.0,
+        "amount": 270.0
+      },
+      {
+        "description": "Wireless Mouse",
+        "quantity": 6,
+        "unit_price": 250.0,
+        "amount": 1500.0
+      },
+      {
+        "description": "HDMI Adapter",
+        "quantity": 4,
+        "unit_price": 499.0,
+        "amount": 1996.0
+      },
+      {
+        "description": "A4 Paper Ream",
+        "quantity": 1,
+        "unit_price": 2400.0,
+        "amount": 2400.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_028.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Lakshmi Office Supplies",
+      "invoice_number": "INV-2025-1028",
+      "invoice_date": "2025-05-20",
+      "subtotal": 3863.0,
+      "tax_amount": 463.56,
+      "total": 4326.56,
+      "currency": "INR",
+      "tax_id": "36VUEAR1993R5ZT",
+      "n_line_items": 4
+    },
+    "line_items": [
+      {
+        "description": "Wireless Mouse",
+        "quantity": 4,
+        "unit_price": 499.0,
+        "amount": 1996.0
+      },
+      {
+        "description": "Whiteboard Marker",
+        "quantity": 1,
+        "unit_price": 250.0,
+        "amount": 250.0
+      },
+      {
+        "description": "Notebook Pack",
+        "quantity": 1,
+        "unit_price": 120.0,
+        "amount": 120.0
+      },
+      {
+        "description": "Ball Pen Box",
+        "quantity": 3,
+        "unit_price": 499.0,
+        "amount": 1497.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_029.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Patel Packaging Works",
+      "invoice_number": "BL/47/2029",
+      "invoice_date": "2025-09-12",
+      "subtotal": 8870.0,
+      "tax_amount": null,
+      "total": 8870.0,
+      "currency": "INR",
+      "tax_id": "24SQJNG4452C2ZU",
+      "n_line_items": 4
+    },
+    "line_items": [
+      {
+        "description": "Wireless Mouse",
+        "quantity": 5,
+        "unit_price": 250.0,
+        "amount": 1250.0
+      },
+      {
+        "description": "File Folder",
+        "quantity": 3,
+        "unit_price": 80.0,
+        "amount": 240.0
+      },
+      {
+        "description": "Monitor Arm",
+        "quantity": 4,
+        "unit_price": 45.0,
+        "amount": 180.0
+      },
+      {
+        "description": "Ball Pen Box",
+        "quantity": 3,
+        "unit_price": 2400.0,
+        "amount": 7200.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_030.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Hyderabad Fresh Mart",
+      "invoice_number": "SI-92794",
+      "invoice_date": "2025-07-08",
+      "subtotal": 10530.0,
+      "tax_amount": 526.5,
+      "total": 11056.5,
+      "currency": "INR",
+      "tax_id": "36ARXQN5947Z3ZS",
+      "n_line_items": 3
+    },
+    "line_items": [
+      {
+        "description": "File Folder",
+        "quantity": 3,
+        "unit_price": 250.0,
+        "amount": 750.0
+      },
+      {
+        "description": "Ball Pen Box",
+        "quantity": 4,
+        "unit_price": 2400.0,
+        "amount": 9600.0
+      },
+      {
+        "description": "Keyboard",
+        "quantity": 4,
+        "unit_price": 45.0,
+        "amount": 180.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_031.jpg",
+    "scanned": true,
+    "fields": {
+      "vendor": "Blue Nile Trading LLC",
+      "invoice_number": "INV-2025-1031",
+      "invoice_date": "2025-07-16",
+      "subtotal": 3514.0,
+      "tax_amount": 421.68,
+      "total": 3935.68,
+      "currency": "AED",
+      "tax_id": "100259958791003",
+      "n_line_items": 3
+    },
+    "line_items": [
+      {
+        "description": "Monitor Arm",
+        "quantity": 1,
+        "unit_price": 250.0,
+        "amount": 250.0
+      },
+      {
+        "description": "Desk Lamp",
+        "quantity": 6,
+        "unit_price": 45.0,
+        "amount": 270.0
+      },
+      {
+        "description": "Notebook Pack",
+        "quantity": 6,
+        "unit_price": 499.0,
+        "amount": 2994.0
+      }
+    ],
+    "expected_valid": true,
+    "defect": null
+  },
+  {
+    "file": "doc_032.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Lakshmi Office Supplies",
+      "invoice_number": "BL/64/2032",
+      "invoice_date": "2025-07-08",
+      "subtotal": 2994.0,
+      "tax_amount": 149.7,
+      "total": 3193.7,
+      "currency": "INR",
+      "tax_id": "36HJPSL4110M7ZG",
+      "n_line_items": 1
+    },
+    "line_items": [
+      {
+        "description": "A4 Paper Ream",
+        "quantity": 6,
+        "unit_price": 499.0,
+        "amount": 2994.0
+      }
+    ],
+    "expected_valid": false,
+    "defect": "total_mismatch"
+  },
+  {
+    "file": "doc_033.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Patel Packaging Works",
+      "invoice_number": "BL/16/2033",
+      "invoice_date": "2025-02-15",
+      "subtotal": 7395.0,
+      "tax_amount": 366.0,
+      "total": 7686.0,
+      "currency": "INR",
+      "tax_id": "24RPLKK5190Z5ZE",
+      "n_line_items": 2
+    },
+    "line_items": [
+      {
+        "description": "Packing Tape",
+        "quantity": 3,
+        "unit_price": 2400.0,
+        "amount": 7200.0
+      },
+      {
+        "description": "Whiteboard Marker",
+        "quantity": 1,
+        "unit_price": 120.0,
+        "amount": 120.0
+      }
+    ],
+    "expected_valid": false,
+    "defect": "subtotal_mismatch"
+  },
+  {
+    "file": "doc_034.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Patel Packaging Works",
+      "invoice_number": "BL/71/2034",
+      "invoice_date": "2025-06-08",
+      "subtotal": 720.0,
+      "tax_amount": null,
+      "total": 720.0,
+      "currency": "INR",
+      "tax_id": "24GSRTH8421L8ZA",
+      "n_line_items": 1
+    },
+    "line_items": [
+      {
+        "description": "Laptop Stand",
+        "quantity": 6,
+        "unit_price": 120.0,
+        "amount": 720.0
+      }
+    ],
+    "expected_valid": false,
+    "defect": "bad_gstin"
+  },
+  {
+    "file": "doc_035.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Gupta Electronics",
+      "invoice_number": "INV-2025-1035",
+      "invoice_date": "2031-10-12",
+      "subtotal": 3650.0,
+      "tax_amount": 657.0,
+      "total": 4307.0,
+      "currency": "INR",
+      "tax_id": "07PZSGN5427L1ZR",
+      "n_line_items": 3
+    },
+    "line_items": [
+      {
+        "description": "HDMI Adapter",
+        "quantity": 2,
+        "unit_price": 850.0,
+        "amount": 1700.0
+      },
+      {
+        "description": "Ball Pen Box",
+        "quantity": 3,
+        "unit_price": 250.0,
+        "amount": 750.0
+      },
+      {
+        "description": "Desk Lamp",
+        "quantity": 1,
+        "unit_price": 1200.0,
+        "amount": 1200.0
+      }
+    ],
+    "expected_valid": false,
+    "defect": "future_date"
+  },
+  {
+    "file": "doc_036.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Hyderabad Fresh Mart",
+      "invoice_number": "TX-75981",
+      "invoice_date": "2025-10-26",
+      "subtotal": 12000.0,
+      "tax_amount": 2160.0,
+      "total": 14210.0,
+      "currency": "INR",
+      "tax_id": "36KAEBP8754U8ZV",
+      "n_line_items": 2
+    },
+    "line_items": [
+      {
+        "description": "Ball Pen Box",
+        "quantity": 2,
+        "unit_price": 1200.0,
+        "amount": 2400.0
+      },
+      {
+        "description": "Printer Toner",
+        "quantity": 4,
+        "unit_price": 2400.0,
+        "amount": 9600.0
+      }
+    ],
+    "expected_valid": false,
+    "defect": "total_mismatch"
+  },
+  {
+    "file": "doc_037.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Acme Cloud Services Inc",
+      "invoice_number": "INV-2025-1037",
+      "invoice_date": "2025-10-02",
+      "subtotal": 14875.0,
+      "tax_amount": null,
+      "total": 14800.0,
+      "currency": "USD",
+      "tax_id": "80-1663476",
+      "n_line_items": 2
+    },
+    "line_items": [
+      {
+        "description": "Laptop Stand",
+        "quantity": 5,
+        "unit_price": 80.0,
+        "amount": 400.0
+      },
+      {
+        "description": "File Folder",
+        "quantity": 6,
+        "unit_price": 2400.0,
+        "amount": 14400.0
+      }
+    ],
+    "expected_valid": false,
+    "defect": "subtotal_mismatch"
+  },
+  {
+    "file": "doc_038.jpg",
+    "scanned": true,
+    "fields": {
+      "vendor": "Gupta Electronics",
+      "invoice_number": "TX-94607",
+      "invoice_date": "2025-05-04",
+      "subtotal": 6560.0,
+      "tax_amount": 787.2,
+      "total": 7347.2,
+      "currency": "INR",
+      "tax_id": "07SUGNJ4663V1ZA",
+      "n_line_items": 3
+    },
+    "line_items": [
+      {
+        "description": "Laptop Stand",
+        "quantity": 5,
+        "unit_price": 1200.0,
+        "amount": 6000.0
+      },
+      {
+        "description": "Packing Tape",
+        "quantity": 6,
+        "unit_price": 80.0,
+        "amount": 480.0
+      },
+      {
+        "description": "Printer Toner",
+        "quantity": 1,
+        "unit_price": 80.0,
+        "amount": 80.0
+      }
+    ],
+    "expected_valid": false,
+    "defect": "bad_gstin"
+  },
+  {
+    "file": "doc_039.pdf",
+    "scanned": false,
+    "fields": {
+      "vendor": "Hyderabad Fresh Mart",
+      "invoice_number": "TX-72299",
+      "invoice_date": "2031-06-15",
+      "subtotal": 4194.0,
+      "tax_amount": null,
+      "total": 4194.0,
+      "currency": "INR",
+      "tax_id": "36AGRXW7881C5Z2",
+      "n_line_items": 2
+    },
+    "line_items": [
+      {
+        "description": "HDMI Adapter",
+        "quantity": 1,
+        "unit_price": 1200.0,
+        "amount": 1200.0
+      },
+      {
+        "description": "USB Cable",
+        "quantity": 6,
+        "unit_price": 499.0,
+        "amount": 2994.0
+      }
+    ],
+    "expected_valid": false,
+    "defect": "future_date"
+  }
+]

@@ -1,0 +1,2 @@
+# Optional: real dense embeddings, cross-encoder reranker, CLIP page embeddings
+sentence-transformers>=3.0

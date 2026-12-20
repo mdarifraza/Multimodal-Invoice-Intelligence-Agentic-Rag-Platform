@@ -1,0 +1,28 @@
+{
+  "documents": 40,
+  "overall_field_accuracy": 0.9972,
+  "per_field_accuracy": {
+    "vendor": 1.0,
+    "invoice_number": 1.0,
+    "invoice_date": 1.0,
+    "subtotal": 1.0,
+    "tax_amount": 1.0,
+    "total": 1.0,
+    "currency": 1.0,
+    "tax_id": 0.975,
+    "line_items": 1.0
+  },
+  "accuracy_pdf_text_layer": 1.0,
+  "accuracy_scanned_ocr": 0.9815,
+  "auto_approved_pct": 72.5,
+  "sent_to_review_pct": 27.5,
+  "field_accuracy_of_auto_approved": 1.0,
+  "injected_defects": 8,
+  "defects_caught": 8,
+  "validation_failures_caught_pct": 100.0,
+  "invalid_records_auto_saved": 0,
+  "ece": 0.0767,
+  "latency_ms_mean": 438.7,
+  "latency_ms_p95": 2843.5,
+  "engine": "heuristic"
+}

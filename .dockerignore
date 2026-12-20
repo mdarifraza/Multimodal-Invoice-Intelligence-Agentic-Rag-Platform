@@ -1,0 +1,13 @@
+.git
+.github
+.env
+data
+**/__pycache__
+**/*.pyc
+.pytest_cache
+.venv
+evaluation/datasets
+evaluation/reports
+tests
+docs
+infra

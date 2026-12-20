@@ -1,0 +1,76 @@
+name: CD
+# Runs only after CI succeeded on main. staging deploys automatically; production waits for manual approval
+# (configure "Required reviewers" on the `production` GitHub Environment).
+on:
+  workflow_run:
+    workflows: [CI]
+    types: [completed]
+    branches: [main]
+permissions: {id-token: write, contents: read}
+
+env:
+  AWS_REGION: ap-south-1
+  TAG: ${{ github.event.workflow_run.head_sha }}
+
+jobs:
+  build-push:
+    if: github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    outputs: {registry: "${{ steps.ecr.outputs.registry }}"}
+    steps:
+      - uses: actions/checkout@v4
+        with: {ref: "${{ github.event.workflow_run.head_sha }}"}
+      - uses: aws-actions/configure-aws-credentials@v4          # OIDC: no long-lived AWS keys in GitHub
+        with: {role-to-assume: "${{ secrets.AWS_ROLE_ARN }}", aws-region: "${{ env.AWS_REGION }}"}
+      - id: ecr
+        uses: aws-actions/amazon-ecr-login@v2
+      - uses: docker/setup-buildx-action@v3
+      - name: Ensure ECR repositories exist
+        run: |
+          for r in invoice-backend invoice-frontend; do
+            aws ecr describe-repositories --repository-names $r >/dev/null 2>&1 || aws ecr create-repository --repository-name $r --image-scanning-configuration scanOnPush=true
+          done
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: infra/docker/Dockerfile.backend
+          push: true
+          tags: "${{ steps.ecr.outputs.registry }}/invoice-backend:${{ env.TAG }},${{ steps.ecr.outputs.registry }}/invoice-backend:latest"
+          cache-from: type=gha
+          cache-to: type=gha,mode=max
+      - uses: docker/build-push-action@v6
+        with:
+          context: .
+          file: infra/docker/Dockerfile.frontend
+          push: true
+          tags: "${{ steps.ecr.outputs.registry }}/invoice-frontend:${{ env.TAG }},${{ steps.ecr.outputs.registry }}/invoice-frontend:latest"
+
+  deploy-staging:
+    needs: build-push
+    runs-on: ubuntu-latest
+    environment: staging
+    steps:
+      - uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.EC2_HOST }}
+          username: ${{ secrets.EC2_USER }}
+          key: ${{ secrets.EC2_SSH_KEY }}
+          script: /opt/invoice-intelligence/infra/scripts/deploy.sh ${{ env.TAG }}
+      - name: Post-deploy smoke test
+        run: |
+          curl -fsS --retry 10 --retry-delay 6 "https://${{ secrets.APP_DOMAIN }}/api/v1/health"
+          curl -fsS "https://${{ secrets.APP_DOMAIN }}/_stcore/health"
+
+  deploy-production:
+    needs: deploy-staging
+    runs-on: ubuntu-latest
+    environment: production          # manual approval gate
+    steps:
+      - uses: appleboy/ssh-action@v1.0.3
+        with:
+          host: ${{ secrets.EC2_HOST }}
+          username: ${{ secrets.EC2_USER }}
+          key: ${{ secrets.EC2_SSH_KEY }}
+          script: /opt/invoice-intelligence/infra/scripts/deploy.sh ${{ env.TAG }}
+      - name: Post-deploy smoke test
+        run: curl -fsS --retry 10 --retry-delay 6 "https://${{ secrets.APP_DOMAIN }}/api/v1/health"

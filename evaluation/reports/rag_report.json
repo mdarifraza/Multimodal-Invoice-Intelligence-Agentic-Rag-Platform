@@ -1,0 +1,20 @@
+{
+  "questions": 115,
+  "answer_accuracy": {
+    "factual_total": 1.0,
+    "factual_vendor": 1.0,
+    "factual_date": 1.0,
+    "aggregation_count": 1.0,
+    "aggregation_sum": 1.0,
+    "multi_hop": 1.0,
+    "unanswerable": 1.0
+  },
+  "answer_accuracy_overall": 1.0,
+  "recall@5": 1.0,
+  "recall@1": 1.0,
+  "mrr": 1.0,
+  "ndcg@5": 1.0,
+  "citation_accuracy": 1.0,
+  "latency_ms_mean": 1.7,
+  "indexed_records": 29
+}

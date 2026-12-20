@@ -1,0 +1,68 @@
+[
+  {
+    "step": "1. Dense only (baseline)",
+    "overall": 0.635,
+    "factual": 0.839,
+    "aggregation": 0.0,
+    "multi_hop": 0.0,
+    "unanswerable": 0.0,
+    "recall@1": 0.839,
+    "mrr": 0.908,
+    "latency_ms": 0.4
+  },
+  {
+    "step": "2. + Hybrid search (BM25 + RRF)",
+    "overall": 0.757,
+    "factual": 0.989,
+    "aggregation": 0.0,
+    "multi_hop": 0.5,
+    "unanswerable": 0.0,
+    "recall@1": 0.989,
+    "mrr": 0.992,
+    "latency_ms": 0.7
+  },
+  {
+    "step": "3. + Reranking & compression",
+    "overall": 0.765,
+    "factual": 1.0,
+    "aggregation": 0.0,
+    "multi_hop": 0.5,
+    "unanswerable": 0.0,
+    "recall@1": 1.0,
+    "mrr": 1.0,
+    "latency_ms": 1.4
+  },
+  {
+    "step": "4. + Self-query, rewrite, multi-query, decomposition",
+    "overall": 0.765,
+    "factual": 1.0,
+    "aggregation": 0.0,
+    "multi_hop": 0.5,
+    "unanswerable": 0.0,
+    "recall@1": 1.0,
+    "mrr": 1.0,
+    "latency_ms": 1.8
+  },
+  {
+    "step": "5. + Text-to-SQL route",
+    "overall": 0.913,
+    "factual": 1.0,
+    "aggregation": 1.0,
+    "multi_hop": 1.0,
+    "unanswerable": 0.0,
+    "recall@1": 1.0,
+    "mrr": 1.0,
+    "latency_ms": 1.7
+  },
+  {
+    "step": "6. + Agentic self-reflection (abstain / retry)",
+    "overall": 1.0,
+    "factual": 1.0,
+    "aggregation": 1.0,
+    "multi_hop": 1.0,
+    "unanswerable": 1.0,
+    "recall@1": 1.0,
+    "mrr": 1.0,
+    "latency_ms": 1.8
+  }
+]

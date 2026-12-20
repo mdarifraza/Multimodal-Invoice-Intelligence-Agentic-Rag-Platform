@@ -1,0 +1,44 @@
+# Production (EC2): images come from ECR; Nginx terminates TLS. Run via infra/scripts/deploy.sh
+services:
+  postgres:
+    image: postgres:16-alpine
+    restart: unless-stopped
+    env_file: [.env]
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER}"]
+      interval: 10s
+      retries: 10
+  qdrant:
+    image: qdrant/qdrant:v1.9.7
+    restart: unless-stopped
+    volumes: [qdrant:/qdrant/storage]
+  backend:
+    image: ${ECR_REGISTRY}/invoice-backend:${IMAGE_TAG}
+    restart: unless-stopped
+    env_file: [.env]
+    environment:
+      DATABASE_URL: postgresql+psycopg://${POSTGRES_USER}:${POSTGRES_PASSWORD}@postgres:5432/${POSTGRES_DB}
+      QDRANT_URL: http://qdrant:6333
+      VECTOR_STORE: qdrant
+      APP_ENV: prod
+    volumes: [uploads:/app/data]
+    depends_on:
+      postgres: {condition: service_healthy}
+  frontend:
+    image: ${ECR_REGISTRY}/invoice-frontend:${IMAGE_TAG}
+    restart: unless-stopped
+    environment:
+      API_URL: http://backend:8000/api/v1
+      API_KEY: ${BACKEND_API_KEY}
+    depends_on: [backend]
+  nginx:
+    image: nginx:1.27-alpine
+    restart: unless-stopped
+    ports: ["80:80", "443:443"]
+    volumes:
+      - ./infra/nginx/nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      - /etc/letsencrypt:/etc/letsencrypt:ro
+      - ./certbot-www:/var/www/certbot
+    depends_on: [frontend, backend]
+volumes: {pgdata: {}, qdrant: {}, uploads: {}}
