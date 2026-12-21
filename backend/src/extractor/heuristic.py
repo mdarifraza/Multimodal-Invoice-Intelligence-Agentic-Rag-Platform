@@ -6,7 +6,6 @@ from decimal import Decimal
 
 from app.schemas.invoice import InvoiceData, LineItem, TaxInfo, parse_amount, parse_date
 
-
 _AMT = r"-?[\d,]+(?:\.\d{1,2})?"
 
 _DATE_PATTERNS = [

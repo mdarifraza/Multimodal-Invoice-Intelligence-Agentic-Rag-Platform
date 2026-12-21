@@ -10,7 +10,6 @@ from typing import Any
 
 from app.schemas.invoice import REQUIRED_FIELDS, InvoiceData
 
-
 GSTIN_RE = re.compile(r"^\d{2}[A-Z]{5}\d{4}[A-Z][1-9A-Z]Z[0-9A-Z]$")
 GENERIC_TAX_ID_RE = re.compile(r"^[A-Z0-9][A-Z0-9\-\. ]{4,19}$")
 _CHARS = "0123456789ABCDEFGHIJKLMNOPQRSTUVWXYZ"
