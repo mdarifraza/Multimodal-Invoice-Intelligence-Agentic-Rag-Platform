@@ -67,6 +67,7 @@ def heuristic_extract(text: str) -> InvoiceData:
     # =========================================================
     # VENDOR
     # =========================================================
+
     for ln in lines[:6]:
         if (
             re.search(r"[A-Za-z]{3,}", ln)
@@ -83,6 +84,7 @@ def heuristic_extract(text: str) -> InvoiceData:
     # =========================================================
     # INVOICE NUMBER
     # =========================================================
+
     invoice_patterns = [
         r"\b((?:[A-Z]{2,}[-/])+(?:[A-Z0-9]+[-/])*[A-Z0-9]+)\b",
         r"\b(?:invoice|inv|bill|receipt)"
@@ -109,6 +111,7 @@ def heuristic_extract(text: str) -> InvoiceData:
     # =========================================================
     # INVOICE DATE
     # =========================================================
+
     date_lines = [
         ln
         for ln in lines
@@ -134,6 +137,7 @@ def heuristic_extract(text: str) -> InvoiceData:
     # =========================================================
     # GST / TAX ID
     # =========================================================
+
     gst = _GSTIN.search(text)
     tax = TaxInfo()
 
@@ -157,20 +161,6 @@ def heuristic_extract(text: str) -> InvoiceData:
 
     # =========================================================
     # SUBTOTAL / TAX / TOTAL
-    #
-    # Supports:
-    #
-    # Subtotal
-    # 38,000.00
-    #
-    # CGST (9%)
-    # 3,420.00
-    #
-    # SGST (9%)
-    # 3,420.00
-    #
-    # Total Amount
-    # 44,840.00
     # =========================================================
 
     total_tax = Decimal("0")
@@ -184,6 +174,7 @@ def heuristic_extract(text: str) -> InvoiceData:
         # -----------------------------------------------------
         # SUBTOTAL
         # -----------------------------------------------------
+
         if re.search(r"\bsub\s*-?\s*total\b", low):
 
             if amount is None:
@@ -196,9 +187,16 @@ def heuristic_extract(text: str) -> InvoiceData:
         # -----------------------------------------------------
         # TAX
         # -----------------------------------------------------
-        elif re.search(
-            r"\b(cgst|sgst|igst|gst|vat|tax)\b",
-            low,
+
+        elif (
+            re.search(
+                r"\b(cgst|sgst|igst|gst|vat|tax)\b",
+                low,
+            )
+            and not re.search(
+                r"\btax\s+invoice\b",
+                low,
+            )
         ):
 
             # Ignore GSTIN / Tax ID lines
@@ -217,12 +215,11 @@ def heuristic_extract(text: str) -> InvoiceData:
                 tax.rate = Decimal(rate.group(1))
 
             # Example:
-            #
             # CGST (9%)
             # 3420.00
             #
-            # _last_amount("CGST (9%)") gives 9,
-            # but 9 is the tax rate, not tax amount.
+            # The 9 is the tax rate, not tax amount.
+
             if rate and amount == Decimal(rate.group(1)):
                 amount = None
 
@@ -230,12 +227,6 @@ def heuristic_extract(text: str) -> InvoiceData:
                 amount = _next_amount(lines, i)
 
             if amount is not None:
-                # Add all taxes:
-                #
-                # CGST = 3420
-                # SGST = 3420
-                #
-                # Total tax = 6840
                 total_tax += amount
                 tax_found = True
 
@@ -244,6 +235,7 @@ def heuristic_extract(text: str) -> InvoiceData:
         # -----------------------------------------------------
         # GRAND TOTAL
         # -----------------------------------------------------
+
         elif (
             re.search(r"\btotal\b", low)
             and not re.search(r"sub\s*-?\s*total", low)
@@ -259,7 +251,7 @@ def heuristic_extract(text: str) -> InvoiceData:
     # Store combined tax amount.
     #
     # CGST 3420 + SGST 3420 = 6840
-    #
+
     if tax_found:
         tax.amount = total_tax
 
@@ -268,6 +260,7 @@ def heuristic_extract(text: str) -> InvoiceData:
     # =========================================================
     # CURRENCY
     # =========================================================
+
     inv.currency = _currency(text)
 
     if inv.currency:
@@ -275,17 +268,6 @@ def heuristic_extract(text: str) -> InvoiceData:
 
     # =========================================================
     # LINE ITEMS
-    #
-    # Supports normal:
-    #
-    # Description  Qty  Unit Price  Amount
-    #
-    # And vertical OCR:
-    #
-    # Description
-    # Quantity
-    # Unit Price
-    # Amount
     # =========================================================
 
     items: list[LineItem] = []
@@ -300,6 +282,7 @@ def heuristic_extract(text: str) -> InvoiceData:
     # ---------------------------------------------------------
     # NORMAL SINGLE-LINE TABLE
     # ---------------------------------------------------------
+
     for ln in lines:
 
         if re.search(
@@ -328,12 +311,8 @@ def heuristic_extract(text: str) -> InvoiceData:
 
     # ---------------------------------------------------------
     # VERTICAL OCR TABLE
-    #
-    # Description
-    # 2
-    # 12,500.00
-    # 25,000.00
     # ---------------------------------------------------------
+
     if not items:
 
         start = None

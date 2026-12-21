@@ -15,6 +15,6 @@
   "mrr": 1.0,
   "ndcg@5": 1.0,
   "citation_accuracy": 1.0,
-  "latency_ms_mean": 1.7,
+  "latency_ms_mean": 9.3,
   "indexed_records": 29
 }

@@ -22,7 +22,7 @@
   "validation_failures_caught_pct": 100.0,
   "invalid_records_auto_saved": 0,
   "ece": 0.0767,
-  "latency_ms_mean": 438.7,
-  "latency_ms_p95": 2843.5,
+  "latency_ms_mean": 318.1,
+  "latency_ms_p95": 2065.2,
   "engine": "heuristic"
 }

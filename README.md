@@ -303,7 +303,7 @@ ruff → mypy → pytest with **coverage ≥ 80%** → **eval gate** (`extractio
 | Injected defects caught by validation + routing | 8 / 8 |
 | **Invalid records saved without review** | **0** |
 | Confidence calibration (ECE) | 0.077 |
-| Latency mean / p95 | 439 ms / 2.8 s (p95 = Tesseract scans) |
+| Latency mean / p95 | 318.1 ms / 2.1 s (p95 = Tesseract scans) |
 
 Three scanned invoices were *held for review even though every extracted field was correct*, because OCR word confidence on the tax ID put its score at 0.84-0.85 (threshold 0.85). That is the conservative behaviour you want from a gate, and the cost of it: extra reviewer work.
 
@@ -329,7 +329,7 @@ See `docs/adr/README.md`. Highlights: validation is independent of the LLM and e
 
 ## 12. Limitations and future work (honest list)
 - **Not yet validated on real data.** Numbers above are synthetic. Handwritten receipts and Hindi bills are supported by design (Tesseract `eng+hin`, vision LLM) but not benchmarked; only the `eng` language pack was available where this was built.
-- **Not exercised end-to-end where this was built:** the Docker images, docker-compose stack, Qdrant store, CLIP multimodal index, cross-encoder reranker, Streamlit UI (syntax-checked only) and the GitHub Actions/AWS deployment. Treat the first deploy as a debugging session. The code paths for the pipeline, API, validation, router, text-to-SQL, agent and offline evaluation are covered by tests.
+- **Local stack validation:** Docker images, docker-compose stack, backend, frontend, PostgreSQL and Qdrant have been exercised locally and the services reached healthy status. The Streamlit container health check passed, but full browser-level UI validation is not claimed here. The GitHub Actions/AWS deployment has not yet been exercised end-to-end; treat the first cloud deploy as a debugging session.
 - Vision-LLM extraction, HyDE and LLM query rewriting need an API key and were not measured.
 - No duplicate-invoice detection yet (add a unique `(vendor, invoice_number)` rule or fuzzy dedupe).
 - Rate limiting is in-process (per worker): use Redis for multi-instance. No Celery/Redis queue, no S3 storage, no Langfuse/LangSmith tracing, no Terraform, RAGAS only stubbed behind `--ragas`. Single EC2 means a brief blip on deploy (use blue/green behind Nginx or move to ECS for zero downtime).

@@ -8,7 +8,7 @@
     "unanswerable": 0.0,
     "recall@1": 0.839,
     "mrr": 0.908,
-    "latency_ms": 0.4
+    "latency_ms": 5.0
   },
   {
     "step": "2. + Hybrid search (BM25 + RRF)",
@@ -19,7 +19,7 @@
     "unanswerable": 0.0,
     "recall@1": 0.989,
     "mrr": 0.992,
-    "latency_ms": 0.7
+    "latency_ms": 5.6
   },
   {
     "step": "3. + Reranking & compression",
@@ -30,7 +30,7 @@
     "unanswerable": 0.0,
     "recall@1": 1.0,
     "mrr": 1.0,
-    "latency_ms": 1.4
+    "latency_ms": 6.1
   },
   {
     "step": "4. + Self-query, rewrite, multi-query, decomposition",
@@ -41,7 +41,7 @@
     "unanswerable": 0.0,
     "recall@1": 1.0,
     "mrr": 1.0,
-    "latency_ms": 1.8
+    "latency_ms": 20.8
   },
   {
     "step": "5. + Text-to-SQL route",
@@ -52,7 +52,7 @@
     "unanswerable": 0.0,
     "recall@1": 1.0,
     "mrr": 1.0,
-    "latency_ms": 1.7
+    "latency_ms": 14.7
   },
   {
     "step": "6. + Agentic self-reflection (abstain / retry)",
@@ -63,6 +63,6 @@
     "unanswerable": 1.0,
     "recall@1": 1.0,
     "mrr": 1.0,
-    "latency_ms": 1.8
+    "latency_ms": 9.4
   }
 ]
