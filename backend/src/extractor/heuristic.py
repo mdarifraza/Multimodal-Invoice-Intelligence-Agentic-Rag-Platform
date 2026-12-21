@@ -331,7 +331,7 @@ def heuristic_extract(text: str) -> InvoiceData:
                 description = lines[i]
                 quantity = lines[i + 1]
                 unit_price = lines[i + 2]
-                amount = lines[i + 3]
+                row_amount = lines[i + 3]
 
                 if (
                     re.search(r"[A-Za-z]", description)
@@ -345,7 +345,7 @@ def heuristic_extract(text: str) -> InvoiceData:
                     )
                     and re.fullmatch(
                         _AMT,
-                        amount,
+                        row_amount,
                     )
                 ):
 
@@ -355,7 +355,7 @@ def heuristic_extract(text: str) -> InvoiceData:
                                 "description": description,
                                 "quantity": quantity,
                                 "unit_price": unit_price,
-                                "amount": amount,
+                                "amount": row_amount,
                             }
                         )
                     )

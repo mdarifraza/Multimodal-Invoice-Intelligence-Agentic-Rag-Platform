@@ -66,7 +66,7 @@ class QdrantStore:
         from qdrant_client.models import FieldCondition, Filter, MatchValue, Range
         if not filt:
             return None
-        must = []
+        must: list = []
         for key, val in filt.items():
             if val is None:
                 continue
@@ -82,7 +82,7 @@ class QdrantStore:
         res = self.client.query_points(self.collection, query=vector.tolist(), limit=k, query_filter=self._filter(filt), with_payload=True).points
         out = []
         for p in res:
-            pl = dict(p.payload)
+            pl = dict(p.payload or {})
             out.append((Chunk(pl.pop("cid"), pl.pop("text"), pl, pl.pop("kind", "ocr_child"), pl.pop("parent_id", None)), float(p.score)))
         return out
 

@@ -13,7 +13,7 @@ router = APIRouter(prefix="/analytics", dependencies=protected)
 
 @router.get("/summary")
 def summary(db: Session = Depends(get_db)) -> dict:
-    by_status = dict(db.execute(select(Document.status, func.count()).group_by(Document.status)).all())
+    by_status: dict[str, int] = {status: count for status, count in db.execute(select(Document.status, func.count()).group_by(Document.status)).all()}
     total_docs = sum(by_status.values())
     auto = by_status.get("auto_approved", 0)
     by_vendor = [{"vendor": v, "currency": c, "total": float(t), "invoices": n}
