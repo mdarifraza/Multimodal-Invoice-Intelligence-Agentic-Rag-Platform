@@ -63,5 +63,5 @@ jobs:
         uses: docker/build-push-action@v6
         with: {context: ., file: infra/docker/Dockerfile.frontend, load: true, tags: "invoice-frontend:ci"}
       - name: Trivy scan (HIGH/CRITICAL)
-        uses: aquasecurity/trivy-action@0.28.0
+        uses: aquasecurity/trivy-action@v0.36.0
         with: {image-ref: "invoice-backend:ci", severity: "HIGH,CRITICAL", exit-code: "1", ignore-unfixed: true}
