@@ -58,7 +58,7 @@ jobs:
       - uses: docker/setup-buildx-action@v3
       - name: Build backend image
         uses: docker/build-push-action@v6
-        with: {context: ., file: infra/docker/Dockerfile.backend, load: true, tags: "invoice-backend:ci", cache-from: "type=gha", cache-to: "type=gha,mode=max"}
+        with: {context: ., file: infra/docker/Dockerfile.backend, load: true, no-cache: true, tags: "invoice-backend:ci"}
       - name: Build frontend image
         uses: docker/build-push-action@v6
         with: {context: ., file: infra/docker/Dockerfile.frontend, load: true, tags: "invoice-frontend:ci"}
